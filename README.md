@@ -1,2 +1,2 @@
 # raphlana-inonni
-I Nonni" interprété par Raph Lana (17 ans, révélé à The Voice Kids Belgique), texte et musique de Michel Vinti, arrangement de Dominique Fievez — une création franco-italienne qui a profondément ému le jury lors des auditions d'Area Sanremo le 12 novembre. 
+« I Nonni », interpretato da Raph Lana (17 anni, rivelatosi a The Voice Kids Belgio), testo e musica di Michel Vinti, arrangiamento di Dominique Fievez — una creazione franco-italiana che ha profondamente commosso la giuria durante le audizioni di Area Sanremo il 12 novembre.
